@@ -1,0 +1,23 @@
+{
+  "name": "ai-food-nutrition-calculator-backend",
+  "version": "1.0.0",
+  "description": "Backend for AI Food Nutrition Calculator for Tunisian Dishes",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["nutrition", "ai", "tunisian", "food"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "multer": "^1.4.5-lts.1",
+    "dotenv": "^16.3.1",
+    "openai": "^4.20.1",
+    "cors": "^2.8.5"
+  }
+}
+
